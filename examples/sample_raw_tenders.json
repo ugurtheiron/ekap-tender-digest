@@ -1,0 +1,43 @@
+{
+  "_comment": "Synthetic data for the README demo. Names and IDs are made up; deadlines are in 2099 so they never expire (parse_tenders.py drops past deadlines), except the last record, which is expired on purpose.",
+  "scrape_date": "2026-10-22",
+  "search_terms": ["yazılım", "bilişim"],
+  "tenders": [
+    {
+      "status": "Katılıma Açık",
+      "procurement_type": "Hizmet",
+      "procedure": "Açık",
+      "location_date": "ANKARA, 15.03.2099 10:00",
+      "tender_id": "2099/9000001",
+      "title": "ÖRNEK VATANDAŞ PORTALI YAZILIM GELİŞTİRME HİZMET ALIMI",
+      "contracting_authority": "ÖRNEK BELEDİYESİ BİLGİ İŞLEM MÜDÜRLÜĞÜ"
+    },
+    {
+      "status": "Katılıma Açık",
+      "procurement_type": "Mal",
+      "procedure": "Açık",
+      "location_date": "İSTANBUL, 20.03.2099 14:00",
+      "tender_id": "2099/9000002",
+      "title": "ÖRNEK SİBER GÜVENLİK ALTYAPISI VE LİSANS ALIMI",
+      "contracting_authority": "ÖRNEK ÜNİVERSİTESİ BİLGİ İŞLEM DAİRE BAŞKANLIĞI"
+    },
+    {
+      "status": "Katılıma Açık",
+      "procurement_type": "Danışmanlık",
+      "procedure": "Belli İstekliler Arasında",
+      "location_date": "İZMİR, 01.04.2099 11:30",
+      "tender_id": "2099/9000003",
+      "title": "ÖRNEK MOBİL UYGULAMA DANIŞMANLIK HİZMETİ",
+      "contracting_authority": "ÖRNEK İL ÖZEL İDARESİ"
+    },
+    {
+      "status": "Katılıma Açık",
+      "procurement_type": "Hizmet",
+      "procedure": "Açık",
+      "location_date": "ANKARA, 15.01.2020 10:00",
+      "tender_id": "2020/9000004",
+      "title": "ÖRNEK YAZILIM BAKIM VE DESTEK ALIMI",
+      "contracting_authority": "ÖRNEK KURUMU BİLGİ İŞLEM DAİRESİ"
+    }
+  ]
+}
